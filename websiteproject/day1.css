@@ -1,0 +1,50 @@
+body{
+    background-color: red;
+}
+
+.headdiv{
+    text-align: center;
+    color: #f0f8ff;
+}
+
+.input{
+    background-color: black;
+    width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 5px;
+      color: white;
+
+}
+
+.mylabel{
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+font-size: bold;
+}
+
+.para{
+    text-align: right;
+    color: blue;
+    font-weight: bolder;
+}
+
+button{
+    background-color: yellow;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+font-weight: bolder; 
+}
+
+.Sign{
+    text-align: center;
+    font-weight: bolder;
+}
+
+span{
+    color: blue;
+}
